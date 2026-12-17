@@ -16,6 +16,5 @@ Bachelor of Science Computer Engineering (SUPSI)<br>
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
 
 ---
-[![](https://komarev.com/ghpvc/?username=themathieu&icon=2&color=8)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
